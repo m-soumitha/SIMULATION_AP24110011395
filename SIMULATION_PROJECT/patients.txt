@@ -1,0 +1,12 @@
+ID: 9
+Name: sri
+Age: 32
+Problem: headace
+Priority: Emergency
+
+ID: 7
+Name: rrr
+Age: 43
+Problem: heart
+Priority: Normal
+
